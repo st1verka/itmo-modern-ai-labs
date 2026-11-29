@@ -1,0 +1,21 @@
+10. Hugging Face: fine-tuning DistilBERT on IMDb
+Model: distilbert/distilbert-base-uncased | dataset: stanfordnlp/imdb
+Run: full splits | device: cuda:0 | seed: 42
+train: 22,500 | validation: 2,500 | test: 25,000
+Epochs: 1 | batch: 16 | max tokens: 128 | LR: 2e-5
+Validation: Accuracy = 86.76% | macro F1 = 86.76%
+Test:       Accuracy = 87.38% | macro F1 = 87.37%
+
+Predictions for original examples (expected label is assigned manually):
+I expected a disaster, but the film surprised me with its warmth and humor.
+  expected: positive | predicted: positive | pos=98.48% | neg=1.52%
+The plot was painfully slow and the dialogue was terrible.
+  expected: negative | predicted: negative | pos=1.32% | neg=98.68%
+The visuals were beautiful, but I never cared about any of the characters.
+  expected: negative | predicted: negative | pos=38.95% | neg=61.05%
+The first act felt slow, but the inventive ending made the whole film worthwhile.
+  expected: positive | predicted: positive | pos=96.49% | neg=3.51%
+Great performances and a moving ending made this film worth watching twice.
+  expected: positive | predicted: positive | pos=98.88% | neg=1.12%
+The trailer was excellent. Unfortunately, the film itself was a waste of time.
+  expected: negative | predicted: negative | pos=1.68% | neg=98.32%

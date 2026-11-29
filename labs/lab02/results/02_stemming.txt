@@ -1,0 +1,14 @@
+02. Stemming
+Word              Porter            Lancaster         Snowball
+running           run               run               run
+runs              run               run               run
+ran               ran               ran               ran
+studies           studi             study             studi
+studying          studi             study             studi
+calves            calv              calv              calv
+wolves            wolv              wolv              wolv
+better            better            bet               better
+organization      organ             org               organ
+organizational    organiz           org               organiz
+university        univers           univers           univers
+universities      univers           univers           univers

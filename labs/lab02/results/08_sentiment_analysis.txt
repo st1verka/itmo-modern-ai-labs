@@ -1,0 +1,36 @@
+08. Movie review sentiment
+Train: 1600 | test: 400
+Accuracy: 71.25%
+Macro precision: 79.77% | macro recall: 71.25% | macro F1: 69.03%
+
+20 most informative words (model likelihood ratios):
+               ludicrous = True              neg : pos    =     21.7 : 1.0
+                  avoids = True              pos : neg    =     12.3 : 1.0
+                   sucks = True              neg : pos    =     12.3 : 1.0
+             outstanding = True              pos : neg    =     12.1 : 1.0
+                 insipid = True              neg : pos    =     11.0 : 1.0
+                 offbeat = True              pos : neg    =     11.0 : 1.0
+                  finest = True              pos : neg    =     10.4 : 1.0
+                  turkey = True              neg : pos    =      9.8 : 1.0
+               addresses = True              pos : neg    =      9.7 : 1.0
+               atrocious = True              neg : pos    =      9.7 : 1.0
+             fascination = True              pos : neg    =      9.7 : 1.0
+                   goals = True              pos : neg    =      9.7 : 1.0
+                seamless = True              pos : neg    =      9.7 : 1.0
+               marvelous = True              pos : neg    =      9.0 : 1.0
+                  annual = True              pos : neg    =      9.0 : 1.0
+              astounding = True              pos : neg    =      9.0 : 1.0
+          excruciatingly = True              neg : pos    =      9.0 : 1.0
+                   fares = True              neg : pos    =      9.0 : 1.0
+               illogical = True              neg : pos    =      9.0 : 1.0
+                    slip = True              pos : neg    =      9.0 : 1.0
+
+Predictions for original examples:
+The performances were wonderful and the ending was deeply moving.
+  pos | pos=96.07% | neg=3.93%
+The plot was painfully slow and the dialogue was terrible.
+  neg | pos=4.12% | neg=95.88%
+I expected a disaster, but the film surprised me with its warmth and humor.
+  neg | pos=42.36% | neg=57.64%
+The visuals were beautiful, but I never cared about any of the characters.
+  pos | pos=76.41% | neg=23.59%

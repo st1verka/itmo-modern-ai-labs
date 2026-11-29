@@ -1,0 +1,13 @@
+06. Category prediction
+Training documents: 2965
+Categories: comp.graphics, rec.autos, rec.sport.hockey, sci.med, sci.space
+The renderer computes shadows for every triangle in the scene.
+  expected: comp.graphics | predicted: comp.graphics
+The mechanic replaced the brake pads and checked the transmission.
+  expected: rec.autos | predicted: rec.autos
+The goalie blocked the puck in the final period of the playoff game.
+  expected: rec.sport.hockey | predicted: rec.sport.hockey
+The physician is reviewing the side effects of the prescribed medication.
+  expected: sci.med | predicted: sci.med
+The satellite entered orbit after the rocket launched from the space center.
+  expected: sci.space | predicted: sci.space

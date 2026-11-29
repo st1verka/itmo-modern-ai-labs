@@ -1,0 +1,9 @@
+07. Name classification
+Train: 6353 | test: 1585
+N    Accuracy       Amelia      Mark    Sophia     Lucas    Jordan
+1    76.03%         female      male    female      male      male
+2    78.55%         female      male    female      male      male
+3    77.16%         female    female    female    female      male
+4    72.68%         female    female    female    female    female
+5    68.58%         female    female    female    female      male
+Best N on the held-out split: 2 (78.55%)

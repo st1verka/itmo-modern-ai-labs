@@ -1,0 +1,27 @@
+09. Latent Dirichlet allocation
+Documents: 10 | terms: 78
+Topics: 2 | passes: 25
+Topic 1:
+  empir            0.035241
+  formul           0.032128
+  time             0.032128
+  histor           0.020856
+  peopl            0.020855
+Topic 2:
+  mathemat         0.037902
+  set              0.027068
+  structur         0.027068
+  call             0.027060
+  later            0.016232
+
+Document  P(topic 1)  P(topic 2)
+       1      0.9465      0.0535
+       2      0.0476      0.9524
+       3      0.0432      0.9568
+       4      0.9512      0.0488
+       5      0.9355      0.0645
+       6      0.0652      0.9348
+       7      0.0580      0.9420
+       8      0.1510      0.8490
+       9      0.9586      0.0414
+      10      0.0521      0.9479

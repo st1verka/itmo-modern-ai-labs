@@ -1,0 +1,26 @@
+05. Bag of Words (Brown)
+Matrix shape: 20 x 400
+Nonzero cells: 699 / 8000
+Preview (8 most frequent terms):
+Chunk         the       of      and     jury       in     that       to     said
+1               5        2        0        2        1        2        0        2
+2               5        3        1        1        2        0        1        0
+3               6        4        1        2        1        1        0        2
+4               2        2        4        1        0        1        2        0
+5               3        1        2        1        0        0        2        2
+6               4        3        1        1        1        1        1        1
+7               6        1        1        2        0        2        0        0
+8               5        2        0        1        2        0        1        1
+9               4        4        0        0        2        0        0        1
+10              4        1        0        1        1        1        2        1
+11              6        3        3        1        1        0        0        1
+12              3        0        4        2        2        0        1        1
+13              6        3        0        1        1        3        0        0
+14              4        0        2        1        0        1        0        0
+15              5        2        2        1        0        1        1        0
+16              3        0        2        0        1        0        0        0
+17              3        1        2        0        0        1        0        1
+18              3        1        2        0        0        1        0        1
+19              3        2        0        0        1        0        2        0
+20              2        1        0        0        2        1        1        0
+Full matrix: results/05_bag_of_words.csv

@@ -1,0 +1,22 @@
+04. Brown corpus: first 1,000 tokens, 50 per chunk
+Chunks: 20. Preview: first 50 characters per chunk.
+01. The Fulton County Grand Jury said Friday an invest
+02. and thanks of the City of Atlanta '' for the manne
+03. Allen Jr. . `` Only a relative handful of such rep
+04. registration and election laws `` are outmoded or 
+05. them the Atlanta and Fulton County purchasing depa
+06. efficiency and reduce the cost of administration '
+07. Georgia's automobile title law was also recommende
+08. Department's handling of federal funds granted for
+09. welfare departments of all the counties in the sta
+10. feel that in the future Fulton County should recei
+11. under fire for its practices in the appointment of
+12. Association and an interim citizens committee . ``
+13. that when the new management takes charge Jan. 1 t
+14. keeping the prices reasonable '' . Ask jail deputi
+15. '' . ( 2 ) Fulton legislators `` work with city of
+16. Office , the Bellwood and Alpharetta prison farms 
+17. 2 , 1913 . They have a son , William Berry Jr. , a
+18. his age as 71 . It listed his wife's age as 74 and
+19. Aj . Henry L. Bowden was listed on the petition as
+20. of office expires Jan. 1 . He will be succeeded by

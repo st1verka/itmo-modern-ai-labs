@@ -1,0 +1,14 @@
+03. Lemmatization
+Word              Noun              Verb
+running           running           run
+runs              run               run
+ran               ran               run
+studies           study             study
+studying          studying          study
+calves            calf              calve
+wolves            wolf              wolves
+better            better            better
+organization      organization      organization
+organizational    organizational    organizational
+university        university        university
+universities      university        universities

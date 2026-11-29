@@ -1,0 +1,5 @@
+01. Tokenization
+Input: Dr. Lee can't join us at 3:30 p.m. Is the meeting still on? Yes, it's online!
+sent_tokenize: ["Dr. Lee can't join us at 3:30 p.m. Is the meeting still on?", "Yes, it's online!"]
+word_tokenize: ['Dr.', 'Lee', 'ca', "n't", 'join', 'us', 'at', '3:30', 'p.m.', 'Is', 'the', 'meeting', 'still', 'on', '?', 'Yes', ',', 'it', "'s", 'online', '!']
+WordPunctTokenizer: ['Dr', '.', 'Lee', 'can', "'", 't', 'join', 'us', 'at', '3', ':', '30', 'p', '.', 'm', '.', 'Is', 'the', 'meeting', 'still', 'on', '?', 'Yes', ',', 'it', "'", 's', 'online', '!']
