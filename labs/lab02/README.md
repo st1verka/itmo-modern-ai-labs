@@ -1,47 +1,28 @@
-# Лабораторная работа № 2. Задачи NLP
+# Лабораторная работа № 2. Решение задач NLP с помощью Hugging Face
 
-Задания 1–9 используют NLTK, scikit-learn и gensim. В задании 10 базовая DistilBERT дообучается на IMDb средствами Hugging Face.
+Работа по дисциплине «Современные методы искусственного интеллекта», Университет ИТМО. Выполнил Ивановский Роман Евгеньевич, группа К3320.
 
-## Запуск в PowerShell
+## Материалы работы
 
-Все команды ниже запускаются из папки `labs/lab02`. Для единого окружения с готовым пакетом gensim на Windows используйте Python 3.13. Вариант установки с CPU:
+- [Отчёт в PDF](report/%D0%9E%D1%82%D1%87%D1%91%D1%82_%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_2.pdf) содержит описание экспериментов, скриншоты и листинги ключевых фрагментов кода.
+- [Исходный код](tasks/) содержит скрипты для всех десяти заданий.
+- [Результаты экспериментов](results/) включают текстовый вывод, [полную матрицу Bag of Words](results/05_bag_of_words.csv) и [метрики DistilBERT](results/10_hugging_face.txt).
+- [Исходные данные для LDA](data/lab02_data.txt) и [скриншоты запусков](screenshots/).
+
+## Выполненные задания
+
+В заданиях 1–5 сравниваются методы токенизации, стемминга и лемматизации, затем строится матрица Bag of Words для фрагментов корпуса Brown. В заданиях 6–9 решаются задачи тематической классификации текстов, классификации имён, анализа тональности отзывов и выделения тем методом LDA.
+
+В задании 10 базовая DistilBERT дообучена на отзывах IMDb с помощью Hugging Face Transformers. На отложенной тестовой выборке из 25 000 отзывов получены **Accuracy 87,38%** и **macro F1 87,37%**.
+
+## Воспроизведение результатов
+
+Для запуска в Windows нужны `uv`, Python 3.13 и [зависимости проекта](requirements.txt). Команды выполняются из папки `labs/lab02` в PowerShell. В примере запускается первое задание, остальные скрипты запускаются аналогично. Для первого запуска нужна сеть, чтобы загрузить корпуса, датасеты и веса модели.
 
 ```powershell
 uv venv --python 3.13 .venv
 uv pip install --python ./.venv/Scripts/python.exe --only-binary :all: -r requirements.txt
-```
-
-Для NVIDIA с поддержкой CUDA 13.0 используйте эту команду установки в созданное окружение:
-
-```powershell
-uv pip install --python ./.venv/Scripts/python.exe --only-binary :all: -r requirements.txt 'torch==2.14.1+cu130' --index https://download.pytorch.org/whl/cu130 --index-strategy unsafe-best-match
-```
-
-После установки:
-
-```powershell
-$labPython = './.venv/Scripts/python.exe'
 $env:NLTK_DATA = Join-Path (Get-Location) '.cache/nltk'
-& $labPython tasks/prepare_nltk.py
+& ./.venv/Scripts/python.exe tasks/prepare_nltk.py
+& ./.venv/Scripts/python.exe tasks/01_tokenization.py
 ```
-
-Текущая локальная копия уже настроена. У неё основное окружение использует Python 3.14, а для задания 9 есть `.venv-lda` с Python 3.13. При первом запуске задания 6 потребуется доступ к источнику 20 Newsgroups, а для задания 10 — к Hugging Face Hub. Результат каждого задания выводится в терминал и сохраняется в `results/`.
-
-## Скриншоты
-
-Сначала выполните команды настройки переменных выше. Если корпуса уже скачаны, повторный запуск `tasks/prepare_nltk.py` можно пропустить. Снимайте терминал сразу после завершения указанной команды. Сохраните свои изображения в `screenshots/` в формате PNG. Для длинного вывода можно сделать два снимка одного задания с суффиксами `_a` и `_b`.
-
-| Файл | Команда | Что должно быть видно |
-| --- | --- | --- |
-| `01_tokenization.png` | `& $labPython tasks/01_tokenization.py` | Исходный текст и три списка токенов |
-| `02_stemming.png` | `& $labPython tasks/02_stemming.py` | Исходные слова и три столбца стеммеров |
-| `03_lemmatization.png` | `& $labPython tasks/03_lemmatization.py` | Столбцы Noun и Verb |
-| `04_chunking.png` | `& $labPython tasks/04_chunking.py` | Число чанков и их фрагменты |
-| `05_bag_of_words.png` | `& $labPython tasks/05_bag_of_words.py` | Размер матрицы, названия столбцов и счётчики |
-| `06_category_prediction.png` | `& $labPython tasks/06_category_prediction.py` | Пять категорий, предложения, ожидаемые и предсказанные метки |
-| `07_name_classification.png` | `& $labPython tasks/07_name_classification.py` | Accuracy и предсказания для всех пяти N, лучший N |
-| `08_sentiment_analysis.png` | `& $labPython tasks/08_sentiment_analysis.py` | Метрики и 20 информативных слов на первом снимке, тексты и вероятности на втором |
-| `09_lda_topics.png` | `& ./.venv-lda/Scripts/python.exe tasks/09_lda_topics.py` | Обе темы, по пять слов и их веса. В едином окружении используйте `$labPython` |
-| `10_hugging_face.png` | `Get-Content results/10_hugging_face.txt` | Размеры выборок, метрики валидации и теста, предсказания на собственных текстах |
-
-В десятом пункте команда для скриншота показывает сохранённый результат. Чтобы самостоятельно повторить обучение, запустите `& $labPython tasks/10_hugging_face.py`. По умолчанию используются полные выборки. Для быстрого прогона отдельно предусмотрены параметры `--train-limit`, `--validation-limit`, `--test-limit`.
