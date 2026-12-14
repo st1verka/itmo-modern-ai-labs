@@ -48,6 +48,7 @@ async def lifespan(app):
 
 app = FastAPI(title="Tiny Shakespeare", version="1.0", lifespan=lifespan,
               docs_url=None, redoc_url=None)
+app.openapi_version = "3.0.3"
 app.mount("/static", StaticFiles(directory=swagger_ui_path))
 
 
@@ -83,4 +84,5 @@ def predict(body: Prompt) -> Result:
         out.append(s.vocab[next_id])
     return Result(prompt=body.prompt, continuation=s.tok.decode(out),
                   tokens=len(out), inference_ms=round((perf_counter()-start)*1000, 3))
+
 
