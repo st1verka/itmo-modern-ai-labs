@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+tokenizers==0.22.2
+fastapi==0.115.12
+pydantic==2.11.5
+uvicorn==0.34.2
+swagger-ui-bundle==1.1.0
+requests==2.32.5

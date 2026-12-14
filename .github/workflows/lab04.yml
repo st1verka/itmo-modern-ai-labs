@@ -1,0 +1,28 @@
+name: Lab04 Docker
+on:
+  push:
+    branches: [lab04-mlops]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    defaults:
+      run:
+        working-directory: labs/lab04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          mkdir evidence
+          sudo apt-get update -qq
+          sudo apt-get install -y xterm imagemagick xvfb
+          pip install playwright requests
+      - run: xvfb-run -a -s "-screen 0 1500x900x24" bash test.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence
+          path: labs/lab04/evidence
