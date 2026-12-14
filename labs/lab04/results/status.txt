@@ -1,0 +1,16 @@
++ eval 'docker ps --filter name=lab04; docker logs lab04; curl -fsS localhost:8000/health; echo'
+++ docker ps --filter name=lab04
+CONTAINER ID   IMAGE     COMMAND                  CREATED         STATUS         PORTS                      NAMES
+e45470a5d9d4   lab04:1   "uvicorn app:app --h…"   7 seconds ago   Up 2 seconds   127.0.0.1:8000->8000/tcp   lab04
+++ docker logs lab04
+/usr/local/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:81.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.17.0.1:57454 - "GET /health HTTP/1.1" 200 OK
+++ curl -fsS localhost:8000/health
+{"status":"ok","model_loaded":true}++ echo
+
++ set +x

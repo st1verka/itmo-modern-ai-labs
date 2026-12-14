@@ -1,0 +1,24 @@
++ eval 'python client.py'
+++ python client.py
+{'status': 'ok', 'model_loaded': True}
+{'prompt': 'ROMEO:', 'continuation': '\nAnd the people,\nAnd I have be be a own man,\n', 'tokens': 16, 'inference_ms': 8.493}
+ 1  ROMEO:    HTTP 200  10.51 ms
+{'prompt': 'KING:', 'continuation': '\nI have the people,\nAnd I have be a people,\nAnd', 'tokens': 16, 'inference_ms': 8.278}
+ 2  KING:     HTTP 200  10.14 ms
+{'prompt': 'I love', 'continuation': '\nI have have have not.\n\n\nMENENIUS:\n', 'tokens': 16, 'inference_ms': 8.053}
+ 3  I love    HTTP 200  9.87 ms
+ 4  ROMEO:    HTTP 200  10.05 ms
+ 5  KING:     HTTP 200  9.82 ms
+ 6  I love    HTTP 200  9.82 ms
+ 7  ROMEO:    HTTP 200  10.23 ms
+ 8  KING:     HTTP 200  9.80 ms
+ 9  I love    HTTP 200  9.65 ms
+10  ROMEO:    HTTP 200  10.13 ms
+11  KING:     HTTP 200  9.70 ms
+12  I love    HTTP 200  9.73 ms
+13  ROMEO:    HTTP 200  10.13 ms
+14  KING:     HTTP 200  9.60 ms
+15  I love    HTTP 200  9.56 ms
+Mean: 9.92 ms   Min: 9.56 ms   Max: 10.51 ms
+Empty prompt: 422
++ set +x

@@ -1,0 +1,70 @@
+{
+  "params": 903360,
+  "initial": 9.354121625423431,
+  "history": [
+    [
+      6.312127530574799,
+      6.444176346063614,
+      629.0283618488401,
+      5.794172099995194
+    ],
+    [
+      5.342597048729658,
+      6.338695555925369,
+      566.0574393051131,
+      5.687836600001901
+    ],
+    [
+      4.905116572976112,
+      6.298177123069763,
+      543.5801267782291,
+      5.649008200001845
+    ],
+    [
+      4.623427944257855,
+      6.333826422691345,
+      563.3079295119992,
+      5.766571699998167
+    ],
+    [
+      4.412761922925711,
+      6.386833727359772,
+      593.9729189676373,
+      5.503980599998613
+    ],
+    [
+      4.264921680092812,
+      6.396263808012009,
+      599.6006246537515,
+      5.232859000003373
+    ]
+  ],
+  "samples": {
+    "1": "\n\n\nTo:\nN,\nGLLUS, and\nENUS. have theOLESINENENS to as myAN\nIIS: and not this,\nI\nMENEN\nVOL of\nIUTTheINIIIUS on:\nIUS:\nI",
+    "3": " I not\nThe gods is he have be our blood.\nI have this\nAnd cannot,\nCORI had I\nCORIOLANUS:\nSICANUS:\nWhy, I will the gods for my\nTo will your name,\nO, with your man.\nIUS:",
+    "6": "\nAnd thetwas we\nAnd is he are\nThat'st that,\nWhen,\nYou had you will speak of the good husband, and so hath, and in Rome.\n\nMENENIUS:\nQENIUS:\nYour name.\n\nSecond Senator:\nMENEN"
+  },
+  "final": {
+    "greedy": [
+      "\nAnd the people,\nAnd I have be be a own man,\nAnd I have be be\nAnd is a own\nAnd I have be be\nAnd I have be\nAnd I have\nAnd I have be\nAnd I have be\nAnd I have\nAnd's good more.\n\n\n",
+      0.25,
+      0.381
+    ],
+    "temperature": [
+      "\nAnd work to he hated to won the memory,\nThen I have cheer me: come\nIn what every kingdom could say.\n\n\n\nAUFIDIOLANUS:\nAnd's vengeance to a present to ba'd it with this husband.\n\nVALERIA:\nMENENI",
+      0.719,
+      0.905
+    ],
+    "top-k": [
+      "\nAnd thetwas we\nAnd is he are\nThat'st that,\nWhen,\nYou had you will speak of the good husband, and so hath, and in Rome.\n\nMENENIUS:\nQENIUS:\nYour name.\n\nSecond Senator:\nMENEN",
+      0.609,
+      0.81
+    ],
+    "top-p": [
+      "\nAnd work to he hated to won the memory,\nThen I have set him: come\nIn what know you without her god's such these cons' the head, and so was to pray\nAmen: and go to myself,\nWho has one will heard\nSo I,\nNo,\nMy",
+      0.719,
+      0.952
+    ]
+  },
+  "peak_MB": 500.461568
+}

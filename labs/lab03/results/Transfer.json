@@ -1,0 +1,70 @@
+{
+  "params": 1278720,
+  "initial": 8.43251883983612,
+  "history": [
+    [
+      5.665654417127371,
+      6.175254315137863,
+      480.705259001149,
+      8.965903199998138
+    ],
+    [
+      4.684639567509294,
+      6.170138835906982,
+      478.25250009983586,
+      8.82321289999527
+    ],
+    [
+      4.3874637465924025,
+      6.202531725168228,
+      493.9981267458227,
+      9.628193500000634
+    ],
+    [
+      4.183450140058994,
+      6.16818043589592,
+      477.31680692816616,
+      10.294990100002906
+    ],
+    [
+      4.028803842142224,
+      6.193495035171509,
+      489.55412857439165,
+      9.88550160000159
+    ],
+    [
+      3.9181651640683413,
+      6.225343704223633,
+      505.3967195954711,
+      9.917365599998448
+    ]
+  ],
+  "samples": {
+    "1": "\nFor the man,\n' the father'd.\n\nMENEN\nBRUT our common--but that have\nAs they should a hundred of his soul,\nThe city is not it is be the most,\nBut he would he are you, which it, no, if\nAnd he will not",
+    "3": " you,\nYou have,, and I can do the\nHe's in his country--\n\nO? for my poor peace,\nAnd, you, when you have no further.\n\nCLARETH:\nYou have a time, we have now,\nWhy I know your voices, to be",
+    "6": "\nI have, and to\nTo be calm,\nTo be their state.\n\nMENENIUS:\nAnd no more, and the gods are long.\n\nVolsce:\nAufus Marcius, sir,\nThat we have you have\nThan a world of Rome,"
+  },
+  "final": {
+    "greedy": [
+      "\nI have a man, and I'll be\nTo the people of the city,\nAnd that I have been in the city.\n\nFirst Murderer:\nI'll be done, and I will not to the people.\n\nFirst Murderer:\nI'll be done, sir, I'll",
+      0.453,
+      0.698
+    ],
+    "temperature": [
+      "\nI have, it remain together.\n\nCORIOLANUS:\nWhy we will? the old honourous hath double hand\nMost Romans!\n\nCOMINIUS:\nWhat's word I am?\n\nMENENIUS:\nBecause he forgot your mechanics.\n\nSIC",
+      0.672,
+      0.857
+    ],
+    "top-k": [
+      "\nI have, and to\nTo be calm,\nTo be their state.\n\nMENENIUS:\nAnd no more, and the gods are long.\n\nVolsce:\nAufus Marcius, sir,\nThat we have you have\nThan a world of Rome,",
+      0.641,
+      0.889
+    ],
+    "top-p": [
+      "\nI have, it for the sword\nKnow for his chunes, now,\nWhere's our common uncle is reporn:\nWith three angry.\n\nFirst Murderer:\nNot to give us to his Capitol?\n\nQUEEN ELIZABETH:\nThey are with him?\n",
+      0.719,
+      0.937
+    ]
+  },
+  "peak_MB": 609.32096
+}

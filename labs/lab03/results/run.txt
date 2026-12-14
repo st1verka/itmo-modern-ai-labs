@@ -1,0 +1,32 @@
+Tiny Shakespeare | chars, tokens, vocabulary: 1115394 338025 11706
+train torch.Size([1024, 65]) validation torch.Size([128, 65]) torch 2.15.0+cpu
+Scratch 903360 initial CE 9.354121625423431
+epoch  train CE  valid CE   valid PPL   train seconds
+1     6.3121     6.4442   629.0284     5.7942
+ROMEO: '\n\n\nTo:\nN,\nGLLUS, and\nENUS. have theOLESINENENS to as myAN\nIIS: and not this,\nI\nMENEN\nVOL of\nIUTTheINIIIUS on:\nIUS:\nI'
+2     5.3426     6.3387   566.0574     5.6878
+3     4.9051     6.2982   543.5801     5.6490
+ROMEO: ' I not\nThe gods is he have be our blood.\nI have this\nAnd cannot,\nCORI had I\nCORIOLANUS:\nSICANUS:\nWhy, I will the gods for my\nTo will your name,\nO, with your man.\nIUS:'
+4     4.6234     6.3338   563.3079     5.7666
+5     4.4128     6.3868   593.9729     5.5040
+6     4.2649     6.3963   599.6006     5.2329
+ROMEO: "\nAnd thetwas we\nAnd is he are\nThat'st that,\nWhen,\nYou had you will speak of the good husband, and so hath, and in Rome.\n\nMENENIUS:\nQENIUS:\nYour name.\n\nSecond Senator:\nMENEN"
+greedy ["\nAnd the people,\nAnd I have be be a own man,\nAnd I have be be\nAnd is a own\nAnd I have be be\nAnd I have be\nAnd I have\nAnd I have be\nAnd I have be\nAnd I have\nAnd's good more.\n\n\n", 0.25, 0.381]
+temperature ["\nAnd work to he hated to won the memory,\nThen I have cheer me: come\nIn what every kingdom could say.\n\n\n\nAUFIDIOLANUS:\nAnd's vengeance to a present to ba'd it with this husband.\n\nVALERIA:\nMENENI", 0.719, 0.905]
+top-k ["\nAnd thetwas we\nAnd is he are\nThat'st that,\nWhen,\nYou had you will speak of the good husband, and so hath, and in Rome.\n\nMENENIUS:\nQENIUS:\nYour name.\n\nSecond Senator:\nMENEN", 0.609, 0.81]
+top-p ["\nAnd work to he hated to won the memory,\nThen I have set him: come\nIn what know you without her god's such these cons' the head, and so was to pray\nAmen: and go to myself,\nWho has one will heard\nSo I,\nNo,\nMy", 0.719, 0.952]
+Transfer 1278720 initial CE 8.43251883983612
+epoch  train CE  valid CE   valid PPL   train seconds
+1     5.6657     6.1753   480.7053     8.9659
+ROMEO: "\nFor the man,\n' the father'd.\n\nMENEN\nBRUT our common--but that have\nAs they should a hundred of his soul,\nThe city is not it is be the most,\nBut he would he are you, which it, no, if\nAnd he will not"
+2     4.6846     6.1701   478.2525     8.8232
+3     4.3875     6.2025   493.9981     9.6282
+ROMEO: " you,\nYou have,, and I can do the\nHe's in his country--\n\nO? for my poor peace,\nAnd, you, when you have no further.\n\nCLARETH:\nYou have a time, we have now,\nWhy I know your voices, to be"
+4     4.1835     6.1682   477.3168    10.2950
+5     4.0288     6.1935   489.5541     9.8855
+6     3.9182     6.2253   505.3967     9.9174
+ROMEO: '\nI have, and to\nTo be calm,\nTo be their state.\n\nMENENIUS:\nAnd no more, and the gods are long.\n\nVolsce:\nAufus Marcius, sir,\nThat we have you have\nThan a world of Rome,'
+greedy ["\nI have a man, and I'll be\nTo the people of the city,\nAnd that I have been in the city.\n\nFirst Murderer:\nI'll be done, and I will not to the people.\n\nFirst Murderer:\nI'll be done, sir, I'll", 0.453, 0.698]
+temperature ["\nI have, it remain together.\n\nCORIOLANUS:\nWhy we will? the old honourous hath double hand\nMost Romans!\n\nCOMINIUS:\nWhat's word I am?\n\nMENENIUS:\nBecause he forgot your mechanics.\n\nSIC", 0.672, 0.857]
+top-k ['\nI have, and to\nTo be calm,\nTo be their state.\n\nMENENIUS:\nAnd no more, and the gods are long.\n\nVolsce:\nAufus Marcius, sir,\nThat we have you have\nThan a world of Rome,', 0.641, 0.889]
+top-p ["\nI have, it for the sword\nKnow for his chunes, now,\nWhere's our common uncle is reporn:\nWith three angry.\n\nFirst Murderer:\nNot to give us to his Capitol?\n\nQUEEN ELIZABETH:\nThey are with him?\n", 0.719, 0.937]

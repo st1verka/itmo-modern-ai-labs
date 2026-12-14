@@ -12,3 +12,15 @@ labs/*/data/cifar10/
 
 # Local editor settings
 .vscode/
+
+.venv*/
+.cache/
+.pytest_cache/
+.idea/
+.env
+labs/lab03/hf/
+labs/lab03/input.txt
+labs/lab03/*.pt
+labs/lab03/*.json
+labs/lab03/run.txt
+labs/lab04/evidence/

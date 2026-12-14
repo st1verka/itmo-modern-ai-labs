@@ -1,7 +1,14 @@
 name: Lab04 Docker
 on:
   push:
-    branches: [lab04-mlops]
+    branches: [main, lab04-mlops]
+    paths:
+      - 'labs/lab04/**'
+      - '.github/workflows/lab04.yml'
+      - '!labs/lab04/report/**'
+      - '!labs/lab04/screenshots/**'
+      - '!labs/lab04/results/**'
+      - '!labs/lab04/README.md'
 permissions:
   contents: read
 jobs:

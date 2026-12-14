@@ -1,0 +1,8 @@
++ eval 'docker images lab04; docker run -d --name lab04 -p 127.0.0.1:8000:8000 lab04:1'
+++ docker images lab04
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+IMAGE     ID             DISK USAGE   CONTENT SIZE   EXTRA
+lab04:1   364e45591d75       1.39GB          297MB
+++ docker run -d --name lab04 -p 127.0.0.1:8000:8000 lab04:1
+e45470a5d9d43730443fe28ab11fd30d2de581145e1deed9f54d4ee2691849d5
++ set +x
